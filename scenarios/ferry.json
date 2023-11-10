@@ -1,0 +1,17 @@
+{
+  "stations": [
+    {"id":"Park", "stock":11, "target":5},
+    {"id":"West", "stock":7, "target":6},
+    {"id":"East", "stock":0, "target":0},
+    {"id":"Town", "stock":1, "target":5},
+    {"id":"Quay", "stock":1, "target":4}
+  ],
+  "lanes": [
+    {"id":"trail", "from":"Park", "to":"West", "capacity":9, "cost":2},
+    {"id":"early", "from":"West", "to":"East", "capacity":4, "cost":1},
+    {"id":"late", "from":"West", "to":"East", "capacity":3, "cost":3},
+    {"id":"bridge", "from":"Park", "to":"Town", "capacity":2, "cost":12},
+    {"id":"town", "from":"East", "to":"Town", "capacity":6, "cost":1},
+    {"id":"quay", "from":"East", "to":"Quay", "capacity":4, "cost":2}
+  ]
+}

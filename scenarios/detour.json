@@ -1,0 +1,14 @@
+{
+  "stations": [
+    {"id":"Market", "stock":9, "target":5},
+    {"id":"Pool", "stock":7, "target":3},
+    {"id":"Station", "stock":2, "target":6},
+    {"id":"Campus", "stock":0, "target":4}
+  ],
+  "lanes": [
+    {"id":"river", "from":"Market", "to":"Station", "capacity":4, "cost":1},
+    {"id":"hill", "from":"Market", "to":"Campus", "capacity":4, "cost":2},
+    {"id":"underpass", "from":"Pool", "to":"Station", "capacity":4, "cost":2},
+    {"id":"bypass", "from":"Pool", "to":"Campus", "capacity":4, "cost":10}
+  ]
+}
