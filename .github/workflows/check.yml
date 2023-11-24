@@ -9,3 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest -v
+      - run: |
+          python3 transfer.py scenarios/detour.json > plan.json
+          python3 verify.py scenarios/detour.json plan.json
+          python3 transfer.py scenarios/ferry.json --stress
